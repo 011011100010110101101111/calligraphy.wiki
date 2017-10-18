@@ -1,3 +1,1 @@
-&copy;2017 Gitor.org
-
-Email:1@gitor.org
+&copy;2017 Gitor.org  &nbsp;&nbsp;&nbsp;&nbsp; Email:1@gitor.org &nbsp;&nbsp;&nbsp; website:http://gitor.org
