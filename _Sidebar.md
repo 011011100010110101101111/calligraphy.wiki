@@ -42,6 +42,5 @@
 
 **使用说明**
 
-**[版本日志](#)**
+**[版本日志](https://github.com/gitors/hp-literature/wiki/versionLog)**
 
-- V1.0.0 设计开发中……敬请期待
