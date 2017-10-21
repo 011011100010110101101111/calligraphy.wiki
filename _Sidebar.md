@@ -3,9 +3,9 @@
 **设计文档** 
 
 - [HOME](https://github.com/gitors/hp-literature/wiki)
-- [系统角色](https://github.com/gitors/hp-literature/wiki/sysRelos)
-    - [系统管理员](https://github.com/gitors/hp-literature/wiki/sysAdmin)
-    - [管理员](https://github.com/gitors/hp-literature/wiki/admin)
+- [系统角色(SysRoles)](https://github.com/gitors/hp-literature/wiki/sysRelos)
+    - [系统管理员(SysAdmin)](https://github.com/gitors/hp-literature/wiki/sysAdmin)
+    - [管理员(Admin)](https://github.com/gitors/hp-literature/wiki/admin)
     - 会员
         - 一级会员
         - 二级会员
