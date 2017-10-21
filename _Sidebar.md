@@ -3,7 +3,7 @@
 **设计文档** 
 
 - [HOME](https://github.com/gitors/hp-literature/wiki)
-- [系统角色](https://github.com/gitors/hp-literature/wiki/sysRoles)
+- [系统角色](https://github.com/gitors/hp-literature/wiki/sysRelos)
     - [系统管理员](https://github.com/gitors/hp-literature/wiki/sysAdmin)
     - [管理员](https://github.com/gitors/hp-literature/wiki/admin)
     - 会员
