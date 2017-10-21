@@ -19,7 +19,7 @@
     - table3
     - table4
     - ……
-- [模块设计]()  
+- [模块设计](https://github.com/gitors/hp-literature/wiki/model)  
     - 主页
     - 用户管理
     - 帖子管理
@@ -40,3 +40,5 @@
 - [目录图]()
 
 **使用说明**
+
+**[版本日志](#)**
