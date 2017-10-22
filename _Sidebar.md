@@ -10,7 +10,9 @@
         - 一级会员
         - 二级会员
         - 三级会员
-        - ……
+        - 四级会员
+        - 五级会员
+        - 高级会员
     - 游客
 - [数据库设计](https://github.com/gitors/hp-literature/wiki/dataBase)
     - 关系型模型描述
@@ -38,7 +40,7 @@
 
 **项目结构说明**
 
-- [目录图]()
+- [目录图](https://github.com/gitors/hp-literature/wiki/codeStructure)
 
 **使用说明**
 
